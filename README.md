@@ -24,5 +24,17 @@ I'm currently learning how to build web applications with JavaScript, while expl
 
 ## 🛠️ Tech stack
 
-```txt
 JavaScript · HTML · CSS · Git · GitHub
+
+## 📌 Current focus
+
+I'm currently building small projects to strengthen my foundations in JavaScript, front-end development, and full-stack application structure.
+
+## 🚀 Projects
+
+I'm working on practice projects such as landing pages, JavaScript applications, and tools focused on automation and data organization.
+
+## 📫 Contact
+
+- Email: nicoleurquizadev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nicole-urquiza-dev/
